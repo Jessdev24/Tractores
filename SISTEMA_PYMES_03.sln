@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SISTEMA_PYMES_03", "SISTEMA_PYMES_03\SISTEMA_PYMES_03.csproj", "{597CDABB-A5C1-4AEA-A646-F2713354BF8B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{597CDABB-A5C1-4AEA-A646-F2713354BF8B}.Debug|x86.ActiveCfg = Debug|x86
+		{597CDABB-A5C1-4AEA-A646-F2713354BF8B}.Debug|x86.Build.0 = Debug|x86
+		{597CDABB-A5C1-4AEA-A646-F2713354BF8B}.Release|x86.ActiveCfg = Release|x86
+		{597CDABB-A5C1-4AEA-A646-F2713354BF8B}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20A4A0C1-E944-4546-B9F9-277EBDD6F6E3}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{597CDABB-A5C1-4AEA-A646-F2713354BF8B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SISTEMA_PYMES_03</RootNamespace>
+    <AssemblyName>SISTEMA_PYMES_03</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>tractor_23930.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MySql.Data, Version=9.1.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\respaldos\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClsTractores.cs" />
+    <Compile Include="ClsAgricultores.cs" />
+    <Compile Include="ClsMarca.cs" />
+    <Compile Include="ClsPersona.cs" />
+    <Compile Include="ClsProveedor.cs" />
+    <Compile Include="ClsReporte.cs" />
+    <Compile Include="EditarTractor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditarTractor.Designer.cs">
+      <DependentUpon>EditarTractor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAsignciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAsignciones.Designer.cs">
+      <DependentUpon>frmAsignciones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCombustible.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCombustible.Designer.cs">
+      <DependentUpon>frmCombustible.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmProyectos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmProyectos.Designer.cs">
+      <DependentUpon>frmProyectos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTractores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTractores.Designer.cs">
+      <DependentUpon>frmTractores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmClientes.Designer.cs">
+      <DependentUpon>frmClientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMarcas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMarcas.Designer.cs">
+      <DependentUpon>frmMarcas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmProveedores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmProveedores.Designer.cs">
+      <DependentUpon>frmProveedores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUsuarioActual.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUsuarioActual.Designer.cs">
+      <DependentUpon>frmUsuarioActual.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUsuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUsuarios.Designer.cs">
+      <DependentUpon>frmUsuarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MDIMenú.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDIMenú.Designer.cs">
+      <DependentUpon>MDIMenú.cs</DependentUpon>
+    </Compile>
+    <Compile Include="miclase.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="GuardarTractores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GuardarTractores.Designer.cs">
+      <DependentUpon>GuardarTractores.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frmAsignciones.resx">
+      <DependentUpon>frmAsignciones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCombustible.resx">
+      <DependentUpon>frmCombustible.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmProyectos.resx">
+      <DependentUpon>frmProyectos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTractores.resx">
+      <DependentUpon>frmTractores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmClientes.resx">
+      <DependentUpon>frmClientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMarcas.resx">
+      <DependentUpon>frmMarcas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmProveedores.resx">
+      <DependentUpon>frmProveedores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUsuarioActual.resx">
+      <DependentUpon>frmUsuarioActual.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUsuarios.resx">
+      <DependentUpon>frmUsuarios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDIMenú.resx">
+      <DependentUpon>MDIMenú.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="GuardarTractores.resx">
+      <DependentUpon>GuardarTractores.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\UserAdd.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\UserEdit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\UserRemove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\VerContraseña.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OcultarContraseña.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Formulario fondo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gratis-png-iconos-de-computadora-compras-felicidad-cliente-thumbnail.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ProveedorLogo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ArticulosLogo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ClienteLogo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\UsuarioLogo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\users_icon-icons.com_57999 %281%29.png" />
+    <None Include="Resources\users_icon-icons.com_57999.png" />
+    <Content Include="tractor_23930.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
