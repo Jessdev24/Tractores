@@ -16,5 +16,10 @@ namespace SISTEMA_PYMES_03
         {
             InitializeComponent();
         }
+
+        private void btningresar_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

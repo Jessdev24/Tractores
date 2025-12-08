@@ -54,14 +54,6 @@ namespace SISTEMA_PYMES_03
         public string observaciones { get { return this.obs; } set { this.obs = value; } }
         public string marca { get { return this.mar; } set { this.mar = value; } }
 
-
-
-
-
-
-
-
-
         //Paso 5. Implementar los metodos
 
         public bool Guardar()

@@ -13,6 +13,7 @@ namespace SISTEMA_PYMES_03
     class ClsAgricultores:ClsPersona
     {
         //paso 3- Declarar las variables privadas que interactuarán con las          
+        
         private int co; // Interatuará con la propiedad codigo
         private string rf; //.... rfc
         private string no; //.... nombre

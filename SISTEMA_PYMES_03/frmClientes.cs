@@ -219,5 +219,14 @@ namespace SISTEMA_PYMES_03
             dgclientes.AllowUserToAddRows = false; // quitar la ultima fila en blanco
         }
 
+        private void txtnombre_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtdireccion_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

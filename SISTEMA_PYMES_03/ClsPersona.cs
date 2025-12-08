@@ -12,12 +12,12 @@ namespace SISTEMA_PYMES_03
     abstract class ClsPersona
     {
         //paso 3.- definir las propiedades que tendrá
-        public abstract int codigo { get; set; } // get=lectura  set=asignacion
-        public abstract string rfc { get; set; }
-        public abstract string nombre { get; set; }
-        public abstract string direccion { get; set; }
+        public abstract string prodInteres { get; set; } // get=lectura  set=asignacion
+        public abstract string proyecto { get; set; }
+        public abstract string compañia { get; set; }
+        public abstract string presupuesto { get; set; }
         public abstract string telefono { get; set; }
-        public abstract string email { get; set; }
+        public abstract string correo { get; set; }
 
         //paso 4.- Definir los metodos que tendrá la clase
         public abstract bool Guardar(); // abstract=heredable,  bool=retornará falso o verdadero         
