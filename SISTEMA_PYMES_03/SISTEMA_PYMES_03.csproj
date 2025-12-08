@@ -135,6 +135,7 @@
       <DependentUpon>MDIMenú.cs</DependentUpon>
     </Compile>
     <Compile Include="miclase.cs" />
+    <Compile Include="NomProyecto.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="GuardarTractores.cs">
